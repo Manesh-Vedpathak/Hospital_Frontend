@@ -20,7 +20,6 @@ import {
 import "./Home.css";
 import PublicNavbar from "../../components/common/PublicNavbar";
 
-
 /* =========================================
    SERVICES
 ========================================= */
@@ -52,7 +51,6 @@ const services = [
     }
 ];
 
-
 /* =========================================
    FEATURES
 ========================================= */
@@ -66,7 +64,6 @@ const features = [
     "Organized hospital management"
 ];
 
-
 /* =========================================
    HOME COMPONENT
 ========================================= */
@@ -75,10 +72,9 @@ function Home() {
 
     const location = useLocation();
 
-
-    /* =========================================
+    /* =====================================
        HANDLE SECTION NAVIGATION
-    ========================================= */
+    ===================================== */
 
     useEffect(() => {
 
@@ -105,7 +101,6 @@ function Home() {
 
         };
 
-        // Wait until Home page has rendered
         const timer = window.setTimeout(
             scrollToSection,
             150
@@ -118,9 +113,9 @@ function Home() {
     }, [location.pathname, location.hash]);
 
 
-    /* =========================================
+    /* =====================================
        UI
-    ========================================= */
+    ===================================== */
 
     return (
 
@@ -131,9 +126,9 @@ function Home() {
             <PublicNavbar />
 
 
-            {/* =========================================
+            {/* =====================================
                 HERO SECTION
-            ========================================= */}
+            ===================================== */}
 
             <section className="public-hero" id="home">
 
@@ -199,13 +194,18 @@ function Home() {
                 </div>
 
 
+                {/* =====================================
+                    PROFESSIONAL HOSPITAL IMAGE
+                ===================================== */}
+
                 <div className="public-hero-visual">
 
                     <div className="public-hero-image-card">
 
                         <img
-                            src="/logo.png"
-                            alt="Hospital healthcare logo"
+                            src="/images/Home.png"
+                            alt="Doctor, nurse and patient in a modern hospital"
+                            loading="eager"
                         />
 
                     </div>
@@ -215,9 +215,9 @@ function Home() {
             </section>
 
 
-            {/* =========================================
+            {/* =====================================
                 QUICK FEATURES
-            ========================================= */}
+            ===================================== */}
 
             <section className="public-highlights">
 
@@ -256,9 +256,9 @@ function Home() {
             </section>
 
 
-            {/* =========================================
+            {/* =====================================
                 ABOUT SECTION
-            ========================================= */}
+            ===================================== */}
 
             <section
                 className="public-about"
@@ -324,9 +324,9 @@ function Home() {
             </section>
 
 
-            {/* =========================================
+            {/* =====================================
                 SERVICES SECTION
-            ========================================= */}
+            ===================================== */}
 
             <section
                 className="public-services"
@@ -386,9 +386,9 @@ function Home() {
             </section>
 
 
-            {/* =========================================
+            {/* =====================================
                 CALL TO ACTION
-            ========================================= */}
+            ===================================== */}
 
             <section className="public-cta">
 
@@ -426,9 +426,9 @@ function Home() {
             </section>
 
 
-            {/* =========================================
+            {/* =====================================
                 CONTACT SECTION
-            ========================================= */}
+            ===================================== */}
 
             <section
                 className="public-contact"
@@ -489,9 +489,9 @@ function Home() {
             </section>
 
 
-            {/* =========================================
+            {/* =====================================
                 FOOTER
-            ========================================= */}
+            ===================================== */}
 
             <footer className="public-footer">
 
@@ -512,6 +512,5 @@ function Home() {
     );
 
 }
-
 
 export default Home;
